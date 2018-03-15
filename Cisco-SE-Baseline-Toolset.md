@@ -3,7 +3,7 @@ This is **not** an attempt to get every SE to use the same toolset for their dev
 # Common Baseline Tools
 | Tool | Common Baseline |
 |------|-----------------|
-| Shell | bash |
+| Shell | [bash](#bash) |
 | Version Control System | Git |
 | VCS Collaboration Platform | GitHub |
 | Scripting Language | Python |
@@ -64,7 +64,7 @@ We are including a container platform in the baseline to make the baseline more 
 
 Why Docker?  Because of its broad use in the DevOps community, and its relative ease of use on both (SE) developer workstations and in production datacenters and cloud services.  Docker containers allow Cisco SEs to share the customized environments that their creations need by including the full build-specs (Dockerfile) for that environment right within their source code.
 
-# Postman
+## Postman
 If you are going to work with APIs, you need an API client.  How else are you going to know if the issue you are experiencing is in your code or simply something not working as expected with the API in question?
 
 Why Postman?  Because it's what most of us are using.  Yes, there are others out there.  Yes, they are all doing pretty much the same thing.  Yes, we understand that the _(insert your favorite API client here)_ has some awesome feature(s) that you really like (Postman has many as well).  This one where we aren't saying that we are picking the "best" or "most robust" or "etc...", we are saying that this one is being used by the most people.  ...and adding one to the baseline will enable us to train and share and generally work better together.
