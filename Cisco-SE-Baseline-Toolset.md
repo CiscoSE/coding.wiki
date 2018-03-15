@@ -4,11 +4,11 @@ This is **not** an attempt to get every SE to use the same toolset for their dev
 | Tool | Common Baseline |
 |------|-----------------|
 | Shell | [bash](#bash) |
-| Version Control System | Git |
-| VCS Collaboration Platform | GitHub |
-| Scripting Language | Python |
-| Container Platform | Docker |
-| RESTful API Client | Postman |
+| Version Control System | [Git](#git) |
+| VCS Collaboration Platform | [GitHub](#github) |
+| Scripting Language | [Python](#python) |
+| Container Platform | [Docker](#docker) |
+| RESTful API Client | [Postman](#postman) |
 
 You are most certainly not limited to using only these tools.  In fact, we encourage you to test, use and prove-out other tools and toolchains.  If there is a tool that would benefit the _entire_ SE population by ensuring that _every_ SE has the tool installed and knows how to use it... Create a [new issue](https://github.com/CiscoSE/coding-practices/issues/new) and recommend its adoption.  Just note that we will challenge you on it 😎, because every addition to this baseline means 6,000+ people have to install it and learn how to use it.
 
