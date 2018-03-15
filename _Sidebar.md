@@ -1,4 +1,4 @@
-# [Home](Home.md)
+# [Home](https://github.com/CiscoSE/coding-practices/wiki/Home)
 [Purpose](https://github.com/CiscoSE/coding-practices/wiki/Purpose)
 
 # General Practices
