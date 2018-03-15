@@ -1,4 +1,5 @@
 # [Home](Home.md)
-* [Purpose](Purpose.md)
+[Purpose](Purpose.md)
+
 # General Practices
-* [Cisco SE Baseline Toolset](Cisco-SE-Baseline-Toolset.md)
+[Cisco SE Baseline Toolset](Cisco-SE-Baseline-Toolset.md)
